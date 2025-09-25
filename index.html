@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Steps Together</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>👣 Our Steps Together</h1>
+  <h3>Satish | Moukthika | Akhila | Kaushik</h3>
+
+  <div class="form-section">
+    <h2>Log Your Steps</h2>
+    <form id="stepForm">
+      <label for="name">Select Name:</label>
+      <select id="name" required>
+        <option value="Satish">Satish</option>
+        <option value="Moukthika">Moukthika</option>
+        <option value="Akhila">Akhila</option>
+        <option value="Kaushik">Kaushik</option>
+      </select>
+      <label for="steps">Steps Today:</label>
+      <input type="number" id="steps" required min="0" placeholder="Enter steps" />
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <div class="leaderboard">
+    <h2>🏆 Today’s Leaderboard</h2>
+    <ul id="leaderboard"></ul>
+  </div>
+
+  <div class="family-goal">
+    <h2>🎯 Family Goal</h2>
+    <p>Goal: 30,000 steps / day</p>
+    <div class="progress-bar">
+      <div id="progress" class="progress">0%</div>
+    </div>
+    <p id="total">Total Steps Today: 0</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
